@@ -77,7 +77,15 @@ Ik heb daarna de volgende API gevonden: [Football-data](https://www.football-dat
 
 Ik heb de data van de API ingeladen door middel van [Axios](ttps://www.npmjs.com/package/axios#features). Axios is een package dat onder andere JSON bestanden kan inladen via Node.js
 
-Daarna kregen we een college van Deanna. Dit ging over de meeste functies van GitHub. HIER is een gedetailleerde samenvatting van het college
+Daarna kregen we een college van Deanna. Dit ging over de meeste functies van GitHub. [Hier](https://github.com/Tomvandenberg11/functional-programming/wiki/Notes#college-deanna-bosschert)
+is een gedetailleerde samenvatting van het college.
+
+### Dinsdag 2 november
+We begonnen de dag met een college van Joost Faber over Async. [Hier](https://github.com/Tomvandenberg11/functional-programming/wiki/Notes#college-joost-faber)
+is een gedetailleerde samenvatting van het college. 
+
+Daarna ben ik verder gegaan met de wiki en mijn readme. Ik heb Bas ook nog een tijdje geholpen met het laten zien van zijn data in de browser. 
+
 
 ### Bronnen:
 - https://stackoverflow.com/questions/38179077/what-is-the-proper-way-to-loop-through-an-array-in-an-ejs-template-after-an-ajax
