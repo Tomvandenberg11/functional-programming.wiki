@@ -1,4 +1,4 @@
-Welcome to the functional-programming wiki!
+Welkom bij de functional programming wiki!
 
 ![Welcome](https://media2.giphy.com/media/PAqjdPkJLDsmBRSYUp/giphy.gif?cid=ecf05e475fyuqs1jvu0h8fxewn823sx6y289mlvzwh7b7kbd&rid=giphy.gif&ct=g)
 
@@ -8,8 +8,8 @@ Hierin vertel ik meer hoe ik de dataset heb schoongemaakt en waarom ik het op de
 * [Data cleaning](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-cleaning)
 
 ## Documentatie 👨🏻‍💻
-Hierin vertel ik meer over de uitleg van de manier waarop gecodeeerd is.
-* [Functional Programming](#)
+Hierin vertel ik meer over de uitleg van de manier waarop gecodeerd is.
+* [Functional Programming](https://github.com/Tomvandenberg11/functional-programming/wiki/Functional-programming)
 
 ## Logboek 📒
 Hierin staat wat ik elke dag heb gedaan gedurende de twee weken van dit vak.
