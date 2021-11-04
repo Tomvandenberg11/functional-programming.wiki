@@ -1,8 +1,5 @@
 Welcome to the functional-programming wiki!
 
-
-[Home](https://github.com/Tomvandenberg11/functional-programming/)
-
 ## Data cleaning 🧽
 Hierin vertel ik meer hoe ik de dataset heb schoongemaakt en waarom ik het op deze manier gedaan heb.
 * [Data filtering](#)
