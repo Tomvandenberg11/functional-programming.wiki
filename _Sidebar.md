@@ -17,4 +17,4 @@
 
 
 ## Evaluatie 💭
-* [Evaluatie](#)
+* [Evaluatie](https://github.com/Tomvandenberg11/functional-programming/wiki/Evaluatie)
