@@ -5,7 +5,7 @@
 * [Data cleaning](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-cleaning)
 
 ## Documentatie 👨🏻‍💻
-* [Functional Programming](#)
+* [Functional Programming](https://github.com/Tomvandenberg11/functional-programming/wiki/Functional-programming)
 
 ## Logboek 📒
 * [Logboek](https://github.com/Tomvandenberg11/functional-programming/wiki/Logboek)
