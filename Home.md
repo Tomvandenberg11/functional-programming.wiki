@@ -1,5 +1,7 @@
 Welcome to the functional-programming wiki!
 
+![Welcome](https://media2.giphy.com/media/PAqjdPkJLDsmBRSYUp/giphy.gif?cid=ecf05e475fyuqs1jvu0h8fxewn823sx6y289mlvzwh7b7kbd&rid=giphy.gif&ct=g)
+
 ## Data cleaning 🧽
 Hierin vertel ik meer hoe ik de dataset heb schoongemaakt en waarom ik het op deze manier gedaan heb.
 * [Data filtering](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-filtering)
