@@ -71,96 +71,6 @@ De data die ik uit de API krijg is enorm. Een klein deel van die data is:
       homeTeam: [Object],
       awayTeam: [Object],
       referees: [Array]
-    },
-    {
-      id: 327269,
-      season: [Object],
-      utcDate: '2021-10-30T14:00:00Z',
-      status: 'FINISHED',
-      matchday: 10,
-      stage: 'REGULAR_SEASON',
-      group: null,
-      lastUpdated: '2021-11-04T08:20:31Z',
-      odds: [Object],
-      score: [Object],
-      homeTeam: [Object],
-      awayTeam: [Object],
-      referees: [Array]
-    },
-    {
-      id: 327271,
-      season: [Object],
-      utcDate: '2021-10-30T14:00:00Z',
-      status: 'FINISHED',
-      matchday: 10,
-      stage: 'REGULAR_SEASON',
-      group: null,
-      lastUpdated: '2021-11-04T08:20:31Z',
-      odds: [Object],
-      score: [Object],
-      homeTeam: [Object],
-      awayTeam: [Object],
-      referees: [Array]
-    },
-    {
-      id: 327265,
-      season: [Object],
-      utcDate: '2021-10-30T16:30:00Z',
-      status: 'FINISHED',
-      matchday: 10,
-      stage: 'REGULAR_SEASON',
-      group: null,
-      lastUpdated: '2021-11-04T08:20:31Z',
-      odds: [Object],
-      score: [Object],
-      homeTeam: [Object],
-      awayTeam: [Object],
-      referees: [Array]
-    },
-    {
-      id: 327266,
-      season: [Object],
-      utcDate: '2021-10-31T14:00:00Z',
-      status: 'FINISHED',
-      matchday: 10,
-      stage: 'REGULAR_SEASON',
-      group: null,
-      lastUpdated: '2021-11-04T08:20:31Z',
-      odds: [Object],
-      score: [Object],
-      homeTeam: [Object],
-      awayTeam: [Object],
-      referees: [Array]
-    },
-    {
-      id: 327272,
-      season: [Object],
-      utcDate: '2021-10-31T16:30:00Z',
-      status: 'FINISHED',
-      matchday: 10,
-      stage: 'REGULAR_SEASON',
-      group: null,
-      lastUpdated: '2021-11-04T08:20:31Z',
-      odds: [Object],
-      score: [Object],
-      homeTeam: [Object],
-      awayTeam: [Object],
-      referees: [Array]
-    },
-    {
-      id: 327263,
-      season: [Object],
-      utcDate: '2021-11-01T20:00:00Z',
-      status: 'FINISHED',
-      matchday: 10,
-      stage: 'REGULAR_SEASON',
-      group: null,
-      lastUpdated: '2021-11-04T08:20:31Z',
-      odds: [Object],
-      score: [Object],
-      homeTeam: [Object],
-      awayTeam: [Object],
-      referees: [Array]
     }
   ]
 }
@@ -184,3 +94,5 @@ axios(configScores)
 Hierbij haal ik via de axios package de API op die ik in `configScores` geconfigureerd heb. Met `matchDate = response.data.matches.map(item => item.utcDate)`
 map ik alle datums in een nieuwe lege array, die ik daarboven al gedeclareerd heb met `let matchDate = []`. 
 Hetzelfde doe ik met de overige functies. Hiermee voeg ik de data die ik nodig heb in lege arrays, waardoor het voor mij overzichtelijker wordt.
+
+Vervolgens is het tijd om de opgehaalde data schoon te maken. Dit proces leg ik verder uit op de pagina [data cleaning](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-cleaning).
