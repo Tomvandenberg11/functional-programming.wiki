@@ -1,4 +1,4 @@
-[Home 🏠](https://github.com/Tomvandenberg11/functional-programming/)
+[Home 🏠](https://github.com/Tomvandenberg11/functional-programming/wiki)
 
 ## Data cleaning 🧽
 * [Data filtering](#)
