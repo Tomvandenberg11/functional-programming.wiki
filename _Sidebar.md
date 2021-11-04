@@ -11,8 +11,8 @@
 * [Logboek](https://github.com/Tomvandenberg11/functional-programming/wiki/Logboek)
 
 ## Notities 📝
-* [College Deanna](https://github.com/Tomvandenberg11/functional-programming/wiki/NotesDeanna)
-* [College Joost](https://github.com/Tomvandenberg11/functional-programming/wiki/NotesJoost)
+* [College Deanna](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Deanna-Bosschert)
+* [College Joost](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Joost-Faber)
 
 ## Evaluatie 💭
 * [Evaluatie](#)
