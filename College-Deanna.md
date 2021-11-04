@@ -1,5 +1,3 @@
-# Notes
-
 ## College Deanna Bosschert
 
 Bij het college van Deanna kregen we uitleg over GitHub. Ze begon met de uileg over de inrichting van de Repository. 
