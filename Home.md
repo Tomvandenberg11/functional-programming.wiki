@@ -2,8 +2,8 @@ Welcome to the functional-programming wiki!
 
 ## Data cleaning 🧽
 Hierin vertel ik meer hoe ik de dataset heb schoongemaakt en waarom ik het op deze manier gedaan heb.
-* [Data filtering](#)
-* [Data cleaning](#)
+* [Data filtering](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-filtering)
+* [Data cleaning](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-cleaning)
 
 ## Documentatie 👨🏻‍💻
 Hierin vertel ik meer over de uitleg van de manier waarop gecodeeerd is.
@@ -17,6 +17,7 @@ Hierin staat wat ik elke dag heb gedaan gedurende de twee weken van dit vak.
 Hierin staan de notities en aantekeningen van de verschillende college's en gesprekken.
 * [College Deanna](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Deanna-Bosschert)
 * [College Joost](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Joost-Faber)
+* [Peer feedback](#)
 
 ## Evaluatie 💭
 * [Evaluatie](#)

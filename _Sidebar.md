@@ -1,8 +1,8 @@
 [Home 🏠](https://github.com/Tomvandenberg11/functional-programming/wiki)
 
 ## Data cleaning 🧽
-* [Data filtering](#)
-* [Data cleaning](#)
+* [Data filtering](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-filtering)
+* [Data cleaning](https://github.com/Tomvandenberg11/functional-programming/wiki/Data-cleaning)
 
 ## Documentatie 👨🏻‍💻
 * [Functional Programming](#)
@@ -13,6 +13,8 @@
 ## Notities 📝
 * [College Deanna](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Deanna-Bosschert)
 * [College Joost](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Joost-Faber)
+* [Peer feedback](#)
+
 
 ## Evaluatie 💭
 * [Evaluatie](#)
