@@ -22,4 +22,4 @@ Hierin staan de notities en aantekeningen van de verschillende college's en gesp
 * [Peer feedback](https://github.com/Tomvandenberg11/functional-programming/wiki/Peer-feedback)
 
 ## Evaluatie 💭
-* [Evaluatie](#)
+* [Evaluatie](https://github.com/Tomvandenberg11/functional-programming/wiki/Evaluatie)
