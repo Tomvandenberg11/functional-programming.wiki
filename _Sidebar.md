@@ -13,7 +13,7 @@
 ## Notities 📝
 * [College Deanna](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Deanna-Bosschert)
 * [College Joost](https://github.com/Tomvandenberg11/functional-programming/wiki/College-Joost-Faber)
-* [Peer feedback](#)
+* [Peer feedback](https://github.com/Tomvandenberg11/functional-programming/wiki/Peer-feedback)
 
 
 ## Evaluatie 💭
