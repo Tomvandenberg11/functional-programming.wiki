@@ -1,4 +1,5 @@
-Bij het college van Joost kregen we uitleg over de verschillende manieren van async. 
+Bij het college van Joost kregen we uitleg over de verschillende manieren van async. Het is belangrijk om async code te hebben om verschillende redenen, 
+bijvoorbeeld omdat de JavaScript dan sneller geladen wordt en omdat de andere functies kunnen laden als er in andere functies errors zijn.
 
 De verschillende manieren waren:
 
