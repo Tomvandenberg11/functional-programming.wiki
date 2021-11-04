@@ -18,8 +18,8 @@ Hierin staat wat ik elke dag heb gedaan gedurende de twee weken van dit vak.
 
 ## Notities 📝
 Hierin staan de notities en aantekeningen van de verschillende college's en gesprekken.
-* [College Deanna](https://github.com/Tomvandenberg11/functional-programming/wiki/Notes#college-deanna-bosschert)
-* [College Joost](https://github.com/Tomvandenberg11/functional-programming/wiki/Notes#college-joost-faber)
+* [College Deanna](https://github.com/Tomvandenberg11/functional-programming/wiki/NotesDeanna)
+* [College Joost](https://github.com/Tomvandenberg11/functional-programming/wiki/NotesJoost)
 
 ## Evaluatie 💭
 * [Evaluatie](#)

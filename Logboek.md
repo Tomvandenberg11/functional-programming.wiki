@@ -9,7 +9,8 @@ Daarna gingen we door met zelfstandig werken. Ik ben begonnen met het opzetten v
 ### Woensdag 27 oktober
 We begonnen
 
-Na de research van gisteren kwam ik er achter dat ik niet vond wat ik kon gebruiken om de oogkleuren om te zetten naar het Engels. Ik heb besloten om de ingevoerde kleuren in een switch te zetten zodat de kleuren omgzet worden naar Engels.
+Na de research van gisteren kwam ik er achter dat ik niet vond wat ik kon gebruiken om de oogkleuren om te zetten naar het Engels. Ik heb besloten om de ingevoerde kleuren in een switch te zetten zodat de kleuren omgezet worden naar Engels.
+Ik heb daar deze bronnen voor gebruikt: [Switch for loop](https://varietyscript.wordpress.com/2013/05/18/switch-versus-object-with-forin-loop-in-javascript/) en [W3Schools JS Switch](https://www.w3schools.com/js/js_switch.asp).
 
 ``` javascript
 const getColor = function (color) {
@@ -86,10 +87,36 @@ is een gedetailleerde samenvatting van het college.
 
 Daarna ben ik verder gegaan met de wiki en mijn readme. Ik heb Bas ook nog een tijdje geholpen met het laten zien van zijn data in de browser. 
 
+### Woensdag 3 november
+Vandaag begonnen we met een kleine uitleg over de Rubrics. Daarna kregen we de opdracht om elkaar te Peer-reviewen. Ik heb het project van Melvin gereviewd en Melvin die van mij.
 
-### Bronnen:
-- https://stackoverflow.com/questions/38179077/what-is-the-proper-way-to-loop-through-an-array-in-an-ejs-template-after-an-ajax
-- https://varietyscript.wordpress.com/2013/05/18/switch-versus-object-with-forin-loop-in-javascript/
-- https://www.w3schools.com/js/js_switch.asp
-- https://drafts.csswg.org/css-color/#named-colors
-- https://github.com/Qix-/color-string
+Daaruit kwamen een aantal interessante issues. Bijvoorbeeld dat mijn `for` loops veroudert zijn en dat ik beter een nieuwe techniek kan gebruiken.
+
+Daarna ging ik verder met mijn project. Ik heb twee modules opgezet om de code schoon te maken. Een daarvan is om de wedstrijddatum naar een leesbare datum om te zetten.
+Ik gebruik de package `moment` om de datum om te zetten.
+
+```javascript
+const moment = require('moment')
+
+module.exports = function filterData(data) { // filter data from API file
+  return data.map((item) => {
+    return moment(item).format('DD-MM-YYYY')
+  })
+}
+```
+
+Ik heb ook mijn code opgeschoond. Zo heb ik `array functions` gebruikt in plaats van de normale `functions`. 
+De feedback van Melvin was heel bruikbaar. Ik heb mijn verouderde `for loops` omgezet naar `array prototype methods`.
+Nu ziet de code er een stuk schoner en overzichtelijker uit.
+
+Daarna had ik met een ander groepje dan mijn support groepje een sit-down over wat iedereen gedaan heeft.
+
+Thuis ben ik nog verder gegaan aan het project. Zo heb ik geprobeerd om een form te implementeren zodat de gebruiker zelf de speelronde kan kiezen.
+Dit is mij vandaag niet gelukt maar ik ga er morgen mee verder.
+
+### Donderdag 4 november
+
+Vanmiddag moet het project worden ingeleverd. Ik heb nog een tijdje geprobeerd om de form werkend te krijgen, maar het is me niet gelukt.
+Ik heb aan Bas en Robert gevraagd of zij wisten hoe ik het kon oplossen, maar zelfs met hun hulp ben ik er niet uit gekomen.
+
+Verder ben ik verder gegaan met het afronden van de  de documentatie. 
